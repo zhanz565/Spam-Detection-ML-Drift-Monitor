@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large / regenerated artifacts
+reports/*.csv
+
+# Keep only key demo plots
+!reports/pr_auc_before_after.png
+!reports/drift_signals_trigger.png
+
+# Model artifacts (optional to keep)
+models/*.joblib
